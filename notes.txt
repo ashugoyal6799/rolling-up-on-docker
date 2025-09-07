@@ -1,0 +1,13 @@
+# Push Docker Image to Docker Hub
+
+1. Check images (optional - just to see what you have)
+docker images
+
+2. Tag for Docker Hub (REQUIRED)
+docker tag docker-node-postgres-redis-app:latest ashugoyal6799/docker-node-postgres-redis:latest
+
+3. Login (REQUIRED)
+docker login
+
+4. Push (REQUIRED)
+docker push ashugoyal6799/docker-node-postgres-redis:latest
